@@ -1,6 +1,9 @@
 # Developer Experience
 Developer experience is super important with so many different frameworks out.  This page will outline how Blazor performs in regards to developer experience.
 
+## Not for Production
+The most important note for Blazor is that it is not ready for production.  Microsoft is not sure that this is a product that they want to support long term.  For this reason it is perfect for playing around with WASM and creating small apps like the one in this presentation but it is not ready for you to roll out Blazor in your next critical project.
+
 ## Syntax
 Blazor uses the standard C# .NET formatting paradigm.  This allows for people who are already working inside of the C# world to make an easy transition into working with Blazor.  The application uses Razor templating so those individuals with Server Side rendered cshtml pages will feel write at home building Blazor cshtml components.  Unfortunately the current version of Blazor is not very flexible with allowing other code formatting styles.  When you deviate from the defaults of how Visual Studio wants the C# to be formatted it just fails to render.  I'm not sure if this is problem with Razor or a problem with Blazor specifically but the strict formatting makes it very difficult for people who working other languages to make that transition.  C# is very much an outsider when it comes to coding conventions.  I primarily work with JavaScript these days so making the transition to the harsh formatting rules of C# made it just a bit harder to work with because it just isn't intuitive.
 
